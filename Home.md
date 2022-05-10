@@ -1,0 +1,82 @@
+**Documento de diseño del juego  **
+Un documento de diseño del juego (GDD) sirve como modelo o plan maestro para crear un juego. Describe la visión general de un juego, así como los detalles. También se incluyen aspectos prácticos, como un cronograma que enumera cuándo se completarán ciertas características, una lista de miembros y responsabilidades del equipo, y planes para probar y lanzar el juego. Un GDD puede proporcionar claridad y enfoque, además sirve como guía y referencia para la persona o personas que trabajan en el desarrollo del juego. Para ser más efectivo, el GDD debe ser lo más completo posible antes de que comience el proceso de desarrollo. Dependiendo de la flexibilidad de los desarrolladores, se puede permitir una cierta cantidad de modificaciones durante el desarrollo, y es posible que se deban hacer varios ajustes después de obtener retroalimentación de los usuarios del juego. 
+ 
+No hay un formato estándar para los documentos de diseño del juego; una búsqueda en Internet proporcionará muchas plantillas para una variedad de escenarios de desarrollo. Las plantillas de GDD a menudo contienen una lista con viñetas de temas o preguntas. En este documento, presentamos una lista similar de preguntas para que reflexione mientras diseña su propio juego. El alcance de estas preguntas es particularmente bueno para equipos pequeños que trabajan en proyectos de desarrollo de juegos. Al anotar respuestas detalladas a las siguientes preguntas creará efectivamente su propio documento de diseño del juego, que servirá como base a través del proceso de desarrollo. 
+ 
+Preguntas sobre la documentación del diseño del juego 
+**1. Visión general **
+Escriba un párrafo corto (3–6 oraciones) que explique su juego. (Esto a veces se llama “la plática de elevador” o elevator pitch: un breve resumen utilizado para describir rápida y simplemente una idea o producto durante un viaje en elevador de 30 segundos). 
+Baker adventures es un juego de plataformas con diferentes ambientes. El jugador controla un  pequeño personaje cuyo objetivo es tratar de sobrevivir a través de saltos entre plataformas  y obtener ventajas de cofres o bloques que encontrará en cada nivel, ganando puntos y monedas en el camino. Cada vez que logra pasar un nivel se le otorga una vida extra y cambia el ambiente del nivel, el jugador tiene un cierto tiempo para poder pasar de nivel, si no logra acabarlo en el tiempo establecido, el personaje morirá y se reiniciará el nivel, el objetivo es lograr llegar al nivel “x” y lograr vencer al villano.
+¿Cómo describiría el género(s)? ¿Es para un jugador o para múltiples jugadores (y, si es el último, cooperativo o competitivo)? 
+Es un juego de acción y plataformas para un sólo jugador. 
+¿Cuál es el público objetivo? Incluya los datos demográficos (la edad, los intereses y la experiencia de juego de los jugadores potenciales), la plataforma del juego (computadora de escritorio, consola o teléfono inteligente) y cualquier equipo especial requerido (como gamepads). 
+Este juego es adecuado para todas las edades y 	fácil para poder jugar y disfrutarlo por jugadores de baja o poca experiencia hasta los más acostumbrados a juegos de mayor dificultad. La plataforma de destino son las computadoras de escritorio, y el juego se controla con el teclado.
+¿Por qué la gente querrá jugar a este juego? ¿Qué características distinguen a este juego de títulos similares? ¿Cuál es el gancho que hará que la gente se interese al principio, cómo el juego mantendrá a la gente interesada y qué lo hace divertido? 
+Nuestro juego es de un ritmo ágil, lo cual lo hace que sea entretenido, sin tanto problema para jugarlo podrán pasar un buen rato jugándolo tendrá momentos donde sea más entretenidos que otros y lo hace muy versátil al estilo de juego de cada jugador. Se utilizará una variedad de imágenes de fondo y efectos especiales para el interés visual. 
+**2. Mecánica **
+Tenga en cuenta que las preguntas que siguen se expresan en términos del personaje principal del juego, a diferencia del jugador, ya que el jugador es el foco de la sección sobre dinámica. Sin embargo, si no existe el personaje, el jugador puede ser considerado como el personaje. 
+¿Cuáles son los objetivos del personaje? Estos pueden dividirse en objetivos a corto, mediano y largo plazo. 
+El objetivo a corto plazo es ir saltando a través de las plataformas. El objetivo a mediano plazo es evitar ser atacado por los enemigos que se encontrará a través de cada nivel. El objetivo a largo plazo es lograr sobrevivir durante el nivel para llegar a la meta. 
+¿Qué habilidades tiene el personaje? Esto debe incluir cualquier acción que el personaje sea capaz de realizar, como moverse, atacar, defender, recolectar elementos, interactuar con el entorno, etc. Describa las habilidades o acciones en detalle; por ejemplo, ¿qué tan alto puede saltar el personaje? ¿Puede el personaje caminar y correr? 
+habilidades: 
+El personaje se mueve hacia la izquierda, hacia la derecha y salta. 
+El personaje puede lanzar bolas de fuego (si es que consigue el item que le otorga esta habilidad), que viajan en línea recta durante un segundo, luego desaparecen del juego si no han chocado con una roca. Si una bola de fuego golpea un enemigo, la bola de fuego y el enemigo se destruyen. 
+El personaje puede conseguir un ítem en específico que le otorgará una mayor cantidad de vida, si el personaje es tocado o golpeado por algún enemigo volverá a tener la misma cantidad de vida que a un inicio del nivel.  
+
+¿Qué obstáculos o dificultades enfrentará el personaje? Algunos obstáculos están activos (como enemigos, proyectiles o trampas) y deben describirse en detalle (cómo afectan al jugador, su ubicación, patrones de movimiento, etc.). Otros obstáculos son pasivos (como puertas que deben desbloquearse, laberintos que deben ser navegados, rompecabezas que deben resolverse o límites de tiempo que deben superarse). ¿Cómo puede el personaje superar estos obstáculos (objetos, armas, hechizos, reflejos rápidos)? 
+Los obstáculos activos son los enemigos que puede encontrar en el nivel que debe evitar o matarlos, tienen direcciones y movimientos simples, la velocidad puede variar acorde a cada enemigo en específico en cada nivel posterior, la cantidad de enemigos aumenta. El obstáculo pasivo que habría es el límite de tiempo para terminar un nivel ** 
+¿Qué objetos puede obtener el personaje? ¿Cuáles son sus efectos, dónde se obtienen y con qué frecuencia aparecen? 
+Cuando se destruye un bloque aleatorio del mapa puede que se obtenga algún ítem con una habilidad en especial, hay un 10 por ciento de posibilidades de que deje un pequeño queso, que es un elemento que el jugador puede recoger aumentar su vida en el doble de la original del mismo modo, hay un 10 por ciento de posibilidades de que se deje una cápsula bicolor, la cual otorga la habilidad de lanzar bolas de fuego al personaje. cada elemento desaparece cuatro segundos después de aparecer, por lo que el jugador debe ser rápido si desea recogerlos. (por lo tanto, hay un 20 por ciento de probabilidad general de que aparezca un elemento especial, que será un queso,  y una píldora bicolor.
+¿Qué recursos se deben administrar (como salud, dinero, energía y experiencia)? ¿Cómo se obtienen y utilizan estos recursos? ¿Son limitados? 
+La vida del personaje se mostrará en forma de una barra o contador numérico, al igual que la habilidad que haya conseguido durante el juego, las bolas de fuego son ilimitadas hasta que pierda la habilidad.
+Describa el entorno del mundo del juego. ¿Qué tan grande es el mundo (en relación con la pantalla)? ¿Hay varias habitaciones o regiones? ¿El juego es lineal o abierto? En otras palabras, ¿hay una progresión estrictamente lineal de niveles o tareas para completar, o puede el personaje seleccionar niveles, explorar el mundo y completar misiones a voluntad? 
+El mundo del juego es una pantalla única, pero presenta un entorno envolvente: después de que el personaje se mueve más allá de un borde de la pantalla, vuelve a aparecer en el borde opuesto. Este diseño hace que el mundo del juego se sienta más grande (al no tener un límite) al tiempo que permite al jugador ver todos los objetos en el mundo del juego al mismo tiempo. 
+**3. Dinámica **
+En esta sección se describe la interacción entre el jugador y la mecánica del juego 
+¿Qué hardware requiere el juego (teclado, mouse, altavoces, gamepad, pantalla táctil)? ¿Qué teclas / botones se usan y cuáles son sus efectos? ¿Cómo se informa al jugador sobre el esquema de control (un documento manual separado, menús del juego, tutoriales o signos en el juego)? 
+Para jugar a este juego, se requiere una computadora de escritorio con un teclado funcional para controlar los movimientos del personaje. También es recomendado el uso de altavoces para mejorar la experiencia de juego. Navegar por los menús requiere un mouse para hacer clic en varios botones. El teclado controla completamente al personaje: las teclas de flecha izquierda / derecha mueven al personaje de adelante hacia atrás ya que es un juego en dos dimensiones, la barra espaciadora hace que el personaje salte y la tecla x lanza bolas de fuego en la situación que el personaje tenga la capacidad de hacerlo. Los controles se ven en la pantalla principal del juego
+¿Qué tipo de competencia necesitará desarrollar el jugador para dominar el juego? ¿Hay acciones complejas que se puedan crear a partir de combinaciones de mecánicas básicas del juego? ¿La mecánica del juego o el entorno del mundo del juego animan directa o indirectamente al jugador a desarrollar o desalentar cualquier estrategia de juego en particular? ¿El rendimiento del jugador afecta la mecánica del juego ? 
+Para dominar este juego, el jugador deberá acostumbrarse a la velocidad de movimiento y la altura de salto del personaje para avanzar a través de las plataformas de cada uno de los niveles. También es necesario entender cómo conseguir los ítems repartidos en el mapa y como utilizarlos para su beneficio
+¿Qué datos de juego se muestran durante el juego (como puntos, salud, elementos recopilados, tiempo restante)? ¿Dónde se muestra esta información en la pantalla? 
+¿Cómo se transmite la información (texto, iconos, gráficos, barras de estado)? 
+Durante el juego habrá un espacio en la parte superior de la pantalla dedicado a la información relevante para el jugador. Esto incluye las vidas restantes, el tiempo que le queda para completar el nivel y los puntos que ha obtenido en ese nivel. Cuando se completa el nivel aparece en pantalla un mensaje de felicitación y de información para saber a qué nivel continúa. Visualmente también se muestra como el tiempo restante se suma como puntaje
+¿Qué menús, pantallas o superposiciones habrá (pantalla de título, ayuda / instrucciones, créditos, juego terminado)? ¿Cómo cambia el jugador entre pantallas y a qué pantallas se puede acceder entre sí? 
+El menú de inicio será sencillo, contará solo con las opciones de comenzar o terminar el juego. Al finalizar un nivel habrá una superposición en la que se muestre el puntaje total, vidas restantes y nombre del siguiente nivel al que se ingresará.
+¿Cómo interactúa el jugador con el juego a nivel de software (pausa, salir, reiniciar, controlar el volumen)? 
+El juego se puede pausar en cualquier momento para poder cerrarlo de manera correcta. La opción se superpondrá.
+**4. Estética **
+Los aspectos visuales, sonoros, narrativos y psicológicos del juego; estos son los elementos que afectan más directamente a la experiencia del jugador. 
+Describe el estilo y la sensación del juego. ¿El juego tiene lugar en un mundo rural, tecnológico o mágico? ¿Se siente el mundo del juego desordenado o escaso, ordenado o caótico, geométrico u orgánico? ¿El humor es alegre o serio? ¿El ritmo es relajante o frenético? Todos los elementos estéticos discutidos aquí deberían trabajar juntos y contribuir a crear un tema coherente y cohesivo. 
+El juego se desarrolla en un campo con vegetación y en lugares rocosos .el mundo del juego se siente cada vez más complicado y caótico debido a la cantidad cada vez mayor de plataformas que hay que saltar y los enemigos que se encuentran en el mapa, pero a grandes rasgos nuestro juego será geométrico y de un humor agradable. El ritmo se puede definir como tranquilo hasta el punto donde el tiempo límite empieza a terminarse. 
+ 
+¿Utiliza el juego pixel art, line art o gráficos realistas? ¿Son los colores brillantes u oscuros, variados o monocromáticos, brillantes u opacos? ¿Habrá animaciones basadas en valores o imágenes? ¿Hay algún efecto especial? Crear una lista de gráficos que utilizará. 
+
+Los gráficos para nuestro juego serán coloridos y de dibujos animados. Habrá una variedad de imágenes de fondo (pixel art)  para hacer que los niveles sean diferentes. Los gráficos básicos requeridos serán nuestro personaje, los enemigos y las plataformas que estarán presentes durante todo el juego. habrá efectos especiales visuales correspondientes a las acciones del jugador y las interacciones entre los objetos del mundo del juego: 
+Aparecerá un efecto de partículas que simule la continuidad del fondo del nivel al avanzar al borde de la pantalla. 
+Los enemigos al hacer daño a nuestro personaje ocasionarán una animación en él. 
+Nuestro personaje al romper bloques hará un efecto visual en los mismos que se están rompiendo. 
+Las bolas de fuego que lance el personaje tendrán una animación. 
+ 
+¿Qué estilo de música de fondo o sonidos ambientales usará el juego? ¿Qué efectos de sonido se utilizarán para las acciones de los personajes o para las interacciones con enemigos, objetos y el medio ambiente? ¿Habrá efectos de sonido correspondientes a las interacciones con la interfaz de usuario? Enumera toda la música y los sonidos que necesitarás. 
+Los menús contarán con un tipo de música de campo que ayudará a ambientar nuestro juego. Se escuchará un pequeño pitido cuando se presionen los botones para saltar. El juego en sí contará con una emocionante música de fondo para reforzar el estado de ánimo del juego. De forma análoga a los efectos visuales descritos anteriormente, habrá efectos de sonido correspondientes a las acciones e interacciones de los jugadores entre los objetos del mundo del juego: 
+Se reproducirá un sonido cuando se salte. 
+Cuando una roca sea destruida
+Se reproducirá un sonido de fuego cuando se dispara cada bola de fuego. 
+Si se recolecta un artículo, se reproducirá un sonido particular.
+ 
+¿Cuál es la historia de fondo más relevante para el juego? ¿Cuál es la motivación del personaje para alcanzar su objetivo? ¿Habrá una trama o una historia que se desarrolle a medida que el jugador avance en el juego? 
+La historia de fondo para el juego es: “Eres un panadero con poderes, encargado de limpiar los alrededores del pueblo en el que vives de los villanos que han llegado de otro planeta para robar tus recetas especiales de panadería. Con la ayuda de distintos poderes que encontrarás por las calles podrás derrotarlos y devolverle el equilibrio a la galaxia.” 
+ 
+¿Qué estado(s) emocional(es) intenta provocar el juego: felicidad, emoción, calma, sorpresa, orgullo, tristeza, tensión, miedo, frustración? 
+Este juego crea una sensación de emoción y tensión al tratar de ir avanzando a través de las plataformas. 
+¿Qué hace que el juego sea "divertido"? Algunos jugadores pueden disfrutar de los gráficos, la música, la historia o las emociones evocadas por el juego. Otras características que los jugadores pueden disfrutar incluyen la 
+Fantasía (simulando experiencias que uno no tiene en la vida real)
+ Juego de roles (identificación con un personaje) 
+iii) Competencia (contra otros jugadores o contra registros previamente establecidos por uno mismo) 
+iv)  Cooperación (trabajando con otros hacia un objetivo común ) 
+v)  Compasión (proporcionar asistencia o rescatar a otros) 
+vi) Descubrimiento (encontrar objetos o explorar un mundo)
+vii) Superar desafíos (como derrotar enemigos o resolver acertijos)
+ viii)	Colección (incluidos elementos del juego o insignias / trofeos por logros) 
+ix) Aspectos sociales (tanto dentro del juego como comunidades que se forman alrededor del juego). 
+El aspecto divertido de este juego proviene de la competencia con uno mismo y con otros para lograr el puntaje más alto posible. (Cada jugador tendrá que hacer un seguimiento de sus propias puntuaciones altas). 
